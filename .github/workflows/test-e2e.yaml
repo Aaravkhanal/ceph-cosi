@@ -3,6 +3,8 @@ name: COSI smoke test
 
 on:
   pull_request:
+  push:
+    branches: [ci/smoke-validation]
   workflow_dispatch:
 
 permissions:
